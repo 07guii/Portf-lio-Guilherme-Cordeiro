@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guilherme Cordeiro Canel | Portfólio</title>
+  <meta name="description" content="Portfólio de Guilherme Cordeiro Canel, estudante de Análise e Desenvolvimento de Sistemas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- Ícones: Devicon (tecnologias) e Font Awesome (interface e redes) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+
+  <!-- ============ MENU ============ -->
+  <header class="nav">
+    <a class="logo" href="#inicio">&lt;gc<span>/</span>&gt;</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav id="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#projetos" hidden>Projetos</a>
+      <a href="#objetivos">Objetivos</a>
+      <a href="#contato" class="nav-cta">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ INÍCIO ============ -->
+    <section id="inicio" class="hero">
+      <div class="hero-text">
+        <p class="hello"><i class="fa-solid fa-terminal"></i> olá, mundo</p>
+        <h1>Guilherme Cordeiro </h1>
+        <p class="role">Estudante de ADS · <span id="typed"></span><span class="cursor">|</span></p>
+        <!-- EDITE AQUI: introdução profissional -->
+        <p class="lead">Movido por tecnologia, programação e pela vontade de construir soluções que resolvem problemas reais. Dedicado, aprendo rápido, me comunico com clareza e me adapto bem a novos desafios.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contato"><i class="fa-solid fa-paper-plane"></i> Vamos conversar</a>
+          <a class="btn ghost" href="#tecnologias"><i class="fa-solid fa-code"></i> Ver tecnologias</a>
+        </div>
+        <div class="socials" id="hero-socials"></div>
+      </div>
+
+      <!-- Cartão em formato de código: o elemento de destaque da página -->
+      <div class="editor" aria-hidden="true">
+        <div class="editor-bar"><i></i><i></i><i></i><span>guilherme.js</span></div>
+<pre><code><b class="k">const</b> <b class="v">guilherme</b> = {
+  <b class="p">curso</b>: <b class="s">"Análise e Desenv. de Sistemas"</b>,
+  <b class="p">foco</b>: <b class="s">"back end"</b>,
+  <b class="p">perfil</b>: [<b class="s">"dedicado"</b>, <b class="s">"adaptativo"</b>],
+  <b class="p">aprendendo</b>: <b class="k">true</b>,
+  <b class="p">procurando</b>: <b class="s">"novos desafios"</b>
+};</code></pre>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE E FORMAÇÃO ============ -->
+    <section id="sobre" class="section">
+      <h2>Sobre mim</h2>
+      <div class="about">
+        <div class="about-text">
+          <!-- EDITE AQUI: texto sobre você -->
+          <p>Sou estudante de Análise e Desenvolvimento de Sistemas e gosto de entender como as coisas funcionam por trás da tela. Cada linha de código é uma chance de aprender algo novo e de tornar um processo mais simples para alguém.</p>
+          <p>Minha experiência na área administrativa me ensinou a trabalhar com organização e responsabilidade, e agora levo essa base para a tecnologia.</p>
+          <ul class="traits" id="traits"></ul>
+        </div>
+        <aside class="edu">
+          <i class="fa-solid fa-graduation-cap edu-icon"></i>
+          <h3>Formação acadêmica</h3>
+          <p class="edu-title">Graduação em Análise e Desenvolvimento de Sistemas</p>
+          <!-- EDITE AQUI: adicione instituição e período, se quiser -->
+          <p class="muted">Foco em desenvolvimento de software, banco de dados e tecnologia.</p>
+          <div class="chips" id="edu-chips"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ TECNOLOGIAS ============ -->
+    <section id="tecnologias" class="section">
+      <h2>Tecnologias</h2>
+      <p class="section-sub">O que uso para estudar, praticar e construir.</p>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <!-- ============ CURSOS ============ -->
+    <section id="cursos" class="section">
+      <h2>Cursos e qualificações</h2>
+      <div class="courses" id="courses"></div>
+    </section>
+
+    <!-- ============ EXPERIÊNCIA ============ -->
+    <section id="experiencia" class="section">
+      <h2>Experiência profissional</h2>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- ============ PROJETOS (aparece quando houver itens em CONFIG.projetos) ============ -->
+    <section id="projetos" class="section" hidden>
+      <h2>Projetos</h2>
+      <div class="projects" id="projects"></div>
+    </section>
+
+    <!-- ============ OBJETIVOS ============ -->
+    <section id="objetivos" class="section">
+      <h2>Objetivos profissionais</h2>
+      <div class="goals" id="goals"></div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section id="contato" class="section contact">
+      <h2>Vamos construir algo juntos?</h2>
+      <p class="section-sub">Escolha o canal que preferir. Respondo com prazer.</p>
+      <div class="contact-grid" id="contact"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Guilherme Cordeiro Canel. Feito com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
